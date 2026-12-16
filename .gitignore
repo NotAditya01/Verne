@@ -1,0 +1,5 @@
+.env*
+!.env.example
+/target/
+node_modules/
+golden_wise_proof.json

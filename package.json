@@ -1,0 +1,14 @@
+{
+  "name": "veren-stellar",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": { "golden-vector": "node --env-file-if-exists=.env.local scripts/golden-vector.mjs" },
+  "dependencies": {
+    "@reclaimprotocol/zk-fetch": "2.2.0",
+    "ethers": "6.17.0"
+  },
+  "optionalDependencies": {
+    "@openzeppelin/relayer-plugin-channels": "0.21.1",
+    "smart-account-kit": "0.11.1"
+  }
+}

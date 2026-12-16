@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = ["crates/soroban-reclaim-core", "contracts/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace.dependencies]
+soroban-sdk = "=25.3.0"
+soroban-reclaim-core = { path = "crates/soroban-reclaim-core" }
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+lto = true
+codegen-units = 1
+panic = "abort"

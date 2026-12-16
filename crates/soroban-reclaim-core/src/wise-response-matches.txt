@@ -1,0 +1,6 @@
+"id":\s*(?<tx_id>[0-9]+)
+"targetAccount":\s*(?<recipient>[0-9]+)
+"status":\s*"(?<status>outgoing_payment_sent)"
+"reference":\s*"(?<reference>ORD-[0-9]+)"
+"targetValue":\s*(?<amount>[0-9]+(?:\.[0-9]{1,2})?)
+"targetCurrency":\s*"(?<currency>[A-Z]{3})"

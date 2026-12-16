@@ -1,0 +1,20 @@
+{
+  "claim_info": {
+    "provider": "http",
+    "parameters": "{\"body\":\"\",\"method\":\"GET\",\"responseMatches\":[{\"type\":\"regex\",\"value\":\"\\\"id\\\":\\\\s*(?<tx_id>[0-9]+)\"},{\"type\":\"regex\",\"value\":\"\\\"targetAccount\\\":\\\\s*(?<recipient>[0-9]+)\"},{\"type\":\"regex\",\"value\":\"\\\"status\\\":\\\\s*\\\"(?<status>outgoing_payment_sent)\\\"\"},{\"type\":\"regex\",\"value\":\"\\\"reference\\\":\\\\s*\\\"(?<reference>ORD-[0-9]+)\\\"\"},{\"type\":\"regex\",\"value\":\"\\\"targetValue\\\":\\\\s*(?<amount>[0-9]+(?:\\\\.[0-9]{1,2})?)\"},{\"type\":\"regex\",\"value\":\"\\\"targetCurrency\\\":\\\\s*\\\"(?<currency>[A-Z]{3})\\\"\"}],\"responseRedactions\":[],\"url\":\"https://api.wise-sandbox.com/v1/transfers/15574445\"}",
+    "context": "{\"contextAddress\":\"0x0000000000000000000000000000000000000000\",\"contextMessage\":\"second proof\",\"extractedParameters\":{\"amount\":\"46.5\",\"currency\":\"EUR\",\"recipient\":\"7993919\",\"reference\":\"ORD-1\",\"status\":\"outgoing_payment_sent\",\"tx_id\":\"15574445\"}}"
+  },
+  "signed_claim": {
+    "claim": {
+      "identifier": "0xe0dc061ae08b45d8d806f8cdfad4a3874f70d121e239575786dd9f6771cf293d",
+      "owner": "0x1212121212121212121212121212121212121212",
+      "timestamp_s": 1797000000,
+      "epoch": 1
+    },
+    "signature": "0x8dd6685c9e67a927a75d752ed7d51c714a14bacc72e49e695fe89cee9fdb5cf275d143b146491ef68ce26b088581e2bc885d0458a41641321c142ba1dfe9c3541c"
+  },
+  "expected_identifier_hex": "0xe0dc061ae08b45d8d806f8cdfad4a3874f70d121e239575786dd9f6771cf293d",
+  "expected_sign_data_utf8": "0xe0dc061ae08b45d8d806f8cdfad4a3874f70d121e239575786dd9f6771cf293d\n0x1212121212121212121212121212121212121212\n1797000000\n1",
+  "expected_eip191_digest_hex": "0xd3330708945fccfd5f3826d3ef18f92a57c503c857b190f5f554701f0aa9468b",
+  "recovered_witness_address": "0x1a642f0e3c3af545e7acbd38b07251b3990914f1"
+}
