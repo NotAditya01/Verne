@@ -276,6 +276,9 @@ dependencies = [
 [[package]]
 name = "compliance-policy"
 version = "0.1.0"
+dependencies = [
+ "soroban-sdk",
+]
 
 [[package]]
 name = "const-oid"
@@ -2041,6 +2044,13 @@ dependencies = [
 [[package]]
 name = "zktls-escrow"
 version = "0.1.0"
+dependencies = [
+ "compliance-policy",
+ "reclaim-verifier",
+ "serde_json",
+ "soroban-reclaim-core",
+ "soroban-sdk",
+]
 
 [[package]]
 name = "zmij"

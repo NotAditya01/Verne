@@ -4,3 +4,15 @@ version.workspace = true
 edition.workspace = true
 publish.workspace = true
 
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk.workspace = true
+soroban-reclaim-core.workspace = true
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+compliance-policy = { path = "../compliance-policy" }
+reclaim-verifier = { path = "../reclaim-verifier" }
+serde_json = "1"
