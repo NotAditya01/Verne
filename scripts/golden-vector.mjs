@@ -136,6 +136,7 @@ async function main() {
     console.log(field + '=' + fixture[field]);
   }
   if (witness !== expectedWitness) console.error('Recovered witness differs from the blueprint witness ' + expectedWitness);
+  process.exit(0);
 }
 
 main().catch(error => {
